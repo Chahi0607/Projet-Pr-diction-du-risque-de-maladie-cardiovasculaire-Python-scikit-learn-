@@ -1,0 +1,10 @@
+# Données (à télécharger sur Kaggle)
+data/
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+.venv/
